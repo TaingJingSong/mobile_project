@@ -1,0 +1,11 @@
+export 'boarding_model.dart';
+export 'user_model.dart';
+export 'member_user_model.dart';
+export 'class_model.dart';
+export 'roles_model.dart';
+export 'teacher_model.dart';
+export 'schedules_model.dart';
+export 'subject_model.dart';
+export 'assignment_model.dart';
+export 'members_model.dart';
+export 'attendance_model.dart';

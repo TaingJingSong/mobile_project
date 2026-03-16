@@ -1,0 +1,16 @@
+export 'boarding_screen.dart';
+export 'login_screen.dart';
+export 'home_screen.dart';
+export 'splash_screen.dart';
+export 'profile_screen.dart';
+export 'class_screen.dart';
+export 'class_detail_screen.dart';
+export 'create_class_screen.dart';
+export 'assignment_screen.dart';
+export 'create_assignment_screen.dart';
+export 'assignment_detail_screen.dart';
+export 'profile_information_screen.dart';
+export 'edit_profile_information_screen.dart';
+export 'change_password_screen.dart';
+export 'check_attendance_screen.dart';
+export 'add_member_screen.dart';

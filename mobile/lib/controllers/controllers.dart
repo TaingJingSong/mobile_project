@@ -1,0 +1,17 @@
+export 'boarding_controller.dart';
+export 'login_controller.dart';
+export 'splash_controller.dart';
+export 'home_controller.dart';
+export 'profile_controller.dart';
+export 'class_controller.dart';
+export 'class_detail_controller.dart';
+export 'create_class_controller.dart';
+export 'assignment_controller.dart';
+export 'google_controller.dart';
+export 'create_assignment_controller.dart';
+export 'assignment_detail_controller.dart';
+export 'profile_information_controller.dart';
+export 'edit_profile_information_controller.dart';
+export 'change_password_controller.dart';
+export 'check_attendance_controller.dart';
+export 'add_member_controller.dart';

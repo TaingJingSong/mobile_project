@@ -1,0 +1,52 @@
+import 'package:flutter/material.dart';
+
+abstract class AppColor {
+  const AppColor();
+
+  static const Color primaryColor = Color(0xFF0B6CE0);
+  static const Color secondaryColor = Color(0xffd99c26);
+  static const Color disableColor = Colors.grey;
+  static const Color redColor = Colors.red;
+  static const Color whiteColor = Colors.white;
+  static const Color greyColor = Colors.grey;
+  static const Color blackColor = Colors.black;
+  static const Color lightGrey = Color(0xFFf6f6f6);
+  static const Color darkGrey = Color(0xFF6D6D6D);
+  static const Color lightYellow = Color(0xFFFFFAD6);
+  static const Color lightPrimary = Color(0xFFD4F9F8);
+  static const Color backgroundColor = Color(0xFFFFFFFF);
+  static const Color lightCyan = Color(0xFFDAFEFF);
+  static const Color homeBackground = Color(0xFFF7F9FA);
+  static const Color raisinBlack = Color(0xFF262626);
+  static const Color blackOlive = Color(0xFF3D3D3D);
+  static const Color taupleGray = Color(0xFF888888);
+  static const Color cheeseColor = Color(0xFFFCA601);
+  static const Color darkLiver = Color(0xFF4F4F4F);
+  static const Color platinum = Color(0xFFE7E7E7);
+  static const Color placeholder = Color(0xFF616161);
+  static const Color info = Color(0xff007AFF);
+  static const Color snackBarColor = Color(0xFF24C759);
+  static const Color silverFoil = Color(0xFFB0B0B0);
+  static const Color barColor = Color(0xFF5D5D5D);
+  static const Color sucess = Color(0xFF24C759);
+  static const Color error = Color(0xFFFF3B30);
+  static const Color lightBlue = Color(0xFF809BD9);
+  static const Color green = Color(0xFF24C759);
+  static const Color americanSilver = Color(0xFFD1D1D1);
+  static const Color warningColor = Color(0xFFFF9500);
+  static const Color errorQrCode = Color(0xFFFF6C64);
+  static const Color outerSpace = Color(0xFF454545);
+  static const Color dayColor = Color(0xFFf04d23);
+  static const Color topBar = Color(0xFF229ca5);
+  static const Color bottomBar = Color(0xFF96fcf5);
+  static const Color horizontalLine = Color(0xFFCCC8C8);
+  static const Color lateColor = Color(0xFFFF6C64);
+  static const Color leaveUsed = Color(0xFF068eff);
+  static const Color leaveRemaining = Color(0xFF38d6d8);
+  static const Color missedBackground = Color(0xFFFFE485);
+  static const Color missedText = Color(0xFFFF9500);
+  static const Color absentBackground = Color(0xFFFFC8C5);
+  static const Color absentText = Color(0xFFFF3B30);
+  static const Color earlyLeave = Color(0xFFAD46FF); 
+  static const Color earlyLeaveBackground = Color(0xFFF3E8FF);
+}
